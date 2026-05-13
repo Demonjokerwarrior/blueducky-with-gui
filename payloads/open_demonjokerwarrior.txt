@@ -1,0 +1,15 @@
+REM Opens a browser and searches for demonjokerwarrior.github.io
+DELAY 200
+ESCAPE
+GUI d
+ALT ESCAPE
+GUI b
+DELAY 700
+PRIVATE_BROWSER
+DELAY 700
+CTRL l
+DELAY 300
+STRING demonjokerwarrior.github.io
+DELAY 300
+ENTER
+DELAY 300

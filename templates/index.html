@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLUETOOTH HID ATTACK v2.0</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="matrix-bg"></div>
+    <div class="container">
+        <header>
+            <h1>&gt; BLUETOOTH_HID_ATTACKER <span class="blink">_</span></h1>
+            <p class="sub">// rubber ducky over bluetooth // demon mode ready</p>
+        </header>
+
+        <div class="card">
+            <div class="card-header">
+                <span class="led red"></span> CONTROL PANEL
+                <span class="status" id="attackStatus">● IDLE</span>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <label>BLUETOOTH ADAPTER</label>
+                    <select id="adapterSelect"></select>
+                    <button id="refreshAdapters" class="small">⟳ REFRESH</button>
+                </div>
+                <div class="form-group">
+                    <label>TARGET MAC ADDRESS</label>
+                    <input type="text" id="targetMac" placeholder="XX:XX:XX:XX:XX:XX">
+                </div>
+                <div class="form-group">
+                    <label>PAYLOAD FILE</label>
+                    <select id="payloadSelect"></select>
+                    <button id="refreshPayloads" class="small">⟳ REFRESH</button>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="demonMode"> DEMON MODE (auto-replay & reconnect)
+                    </label>
+                </div>
+                <div class="button-group">
+                    <button id="startBtn" class="glow">▶ START ATTACK</button>
+                    <button id="stopBtn" class="danger">⏹ STOP</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <span class="led green"></span> CONSOLE LOG
+            </div>
+            <div class="console" id="logConsole">
+                <div>&gt; system ready. waiting for commands...</div>
+            </div>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
